@@ -1,4 +1,12 @@
-ifeq ($(TARGET_DEVICE),cla5_h8910)
-	subdir_makefiles=$(call first-makefiles-under,$(LOCAL_PATH))
-	$(foreach mk,$(subdir_makefiles),$(info including $(mk) ...)$(eval include $(mk)))
+#
+# Copyright (C) 2026 The Android Open Source Project
+# Copyright (C) 2026 SebaUbuntu's TWRP device tree generator
+#
+# SPDX-License-Identifier: Apache-2.0
+#
+
+LOCAL_PATH := $(call my-dir)
+
+ifeq ($(TARGET_DEVICE),TECNO-CLA5)
+include $(call all-subdir-makefiles,$(LOCAL_PATH))
 endif
